@@ -1,5 +1,9 @@
 # vibeBrowser
 
+<p align="center">
+  <img src="public/banner.png" alt="vibeBrowser banner" width="720">
+</p>
+
 A hallucination browser — every page is AI-generated.
 
 Enter any URL and watch the AI generate a fake but realistic version of that website. Click links to explore deeper. Search for anything. Nothing is real, but everything feels like it could be.
